@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <h<tr>
+          <td>hari</td>
+          <td>66</td>
+          <td>55</td>
+        </tr>ead>
+    <link rel="stylesheet" href="styles.css" type="text/css" media="all" />
+  </head>
+  <body>
+    <div>
+      <h1> KGCAS COLLEGE OF ARTS AND SCIENCE</h1>
+      <div id="profile">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCC9OzniVsiwh8v0HKxiJrHWudCFc_w1CDB6GDWqrWHw&s=10" alt="" /> 
+        <h3><br><a href="#https://www.kgcas.com/"target="_blank">COLLEGE LINK-CLICK HERE</a></br></h3>
+        <h2><i><p>Founded in 2005 and located in the foothills of the Western Ghats in Coimbatore, Tamil Nadu, KG College of Arts and Science (KGCAS) is an ISO-certified, autonomous institution. It offers a unique industry-integrated learning environment sponsored by KG Information Systems Private Limited (KGiSL).Highlights at a Glance:Academics: Offers over 20 UG, PG, and Ph.D. programs across 21 departments (including Management, Computer Science, Arts, and Sciences).Industry Connection: Features 8 industry-integrated innovation labs on campus alongside corporate offices for major IT companies.Placements: Boasts a 95% placement success rate with access to global certifications from platforms like Coursera.Campus Life: Provides a 40-acre campus with well-equipped libraries, a modern gym, and diverse sports facilities.</h2></i></p>     
+      </div>
+    </div>
+    <div id="table">
+      <table border="3" cellpading="10" cellspacing="4" margin-left="10px">
+        <tr>
+          <th>NAME</th>
+          <th>PHONE NUMBER</th>
+          <th>GROUP</th>
+        </tr>
+
+        <tr>
+          <td>Nandha</td>
+          <td>9999332</td>
+          <td>B.Sc.cs</td>
+        </tr>
+        
+        <tr>
+          <td>Hari</td>
+          <td>987654321</td>
+          <td>B.Sc.Cs(AI&DS)</td>
+        </tr>
+
+        <tr>
+          <td>Kanishk</td>
+          <td>0000000000</td>
+          <td>B.Sc.DS</td>
+        </tr>
+
+        </table>      
+    </div>
+  </body>
+</html>
+
+
+body{
+  padding: 25px;
+}
+.title {
+	color: #5C6AC4;
+}
+div{
+  text-align:center;
+  height:1300px;
+  width: 600px;
+  border:2px solid;
+}
+img{
+  height:200px;
+  width:300px;
+
+}
+#profile{
+  width:300px;
+  height:200px;
+  margin-left: 90px;
+  border:5px solid;
+}
+#table{
+  width:auto;
+  height:auto;
+  border-collapse: collapse;
+  margin:20px;
+  display: flex;
+  justify-content: center;
+}
+
+
